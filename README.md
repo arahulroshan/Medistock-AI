@@ -1,6 +1,17 @@
 # MediStock AI — Healthcare Medicine Supply Intelligence Platform 
 
 MediStock AI is a full-stack healthcare supply intelligence platform designed to predict medicine stockouts, monitor batch expirations, coordinate hospital-to-hospital redistribution, automate procurement sizing, and provide AI-assisted decision support.
+🚀 Live Demo
+
+Explore the application:
+
+https://medistock-ai-omega.vercel.app/
+
+⚙️ Installation & Setup
+
+Clone the repository:
+
+git clone https://github.com/arahulroshan/medistock-ai.git
 
 ## Features
 
