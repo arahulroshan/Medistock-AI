@@ -1,0 +1,6 @@
+{
+  "name": "MediStock AI",
+  "description": "AI-Powered Healthcare Medicine Supply Intelligence Platform with predictive stockout forecasting, expiry intelligence, and hospital-to-hospital smart redistribution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
